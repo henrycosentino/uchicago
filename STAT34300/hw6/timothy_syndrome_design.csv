@@ -1,0 +1,52 @@
+sample_id,genotype,differentiation_state,donor
+GSM627786,control,neurons at rest (day 45 of differentiation),IM23
+GSM627787,control,iPSC,IM23
+GSM627788,control,neurons at rest (day 45 of differentiation),IM23
+GSM627789,control,neurons at rest (day 45 of differentiation),IM23
+GSM627790,control,neurospheres (at day 7 in suspension),IM23
+GSM627791,control,iPSC,IM23
+GSM627792,control,iPSC,IM25
+GSM627794,control,neurons at rest (day 45 of differentiation),NH1
+GSM627795,control,neurons at rest (day 45 of differentiation),NH1
+GSM627796,control,neurons kept in 67mM KCl for 9h,NH1
+GSM627797,control,neurospheres (at day 7 in suspension),NH1
+GSM627798,control,neurons at rest (day 45 of differentiation),NH1
+GSM627799,control,neurons kept in 67mM KCl for 9h,NH1
+GSM627800,control,neurospheres (at day 7 in suspension),NH1
+GSM627801,control,iPSC,NH1
+GSM627802,control,neurons at rest (day 45 of differentiation),NH2
+GSM627803,control,neurons kept in 67mM KCl for 9h,NH2
+GSM627804,control,neurospheres (at day 7 in suspension),NH2
+GSM627805,control,neurons at rest (day 45 of differentiation),NH2
+GSM627806,control,neurons kept in 67mM KCl for 9h,NH2
+GSM627807,control,neurospheres (at day 7 in suspension),NH2
+GSM627808,control,iPSC,NH2
+GSM627811,TS,iPSC,T7643
+GSM627812,TS,neurons at rest (day 45 of differentiation),T7643
+GSM627813,TS,neurons kept in 67mM KCl for 9h,T7643
+GSM627814,TS,neurospheres (at day 7 in suspension),T7643
+GSM627815,TS,neurons at rest (day 45 of differentiation),T7643
+GSM627816,TS,neurons kept in 67mM KCl for 9h,T7643
+GSM627817,TS,neurospheres (at day 7 in suspension),T7643
+GSM627818,TS,iPSC,T7643
+GSM627819,TS,neurons at rest (day 45 of differentiation),T7643
+GSM627820,TS,neurons kept in 67mM KCl for 9h,T7643
+GSM627821,TS,neurospheres (at day 7 in suspension),T7643
+GSM627822,TS,neurons at rest (day 45 of differentiation),T7643
+GSM627823,TS,neurons kept in 67mM KCl for 9h,T7643
+GSM627824,TS,neurospheres (at day 7 in suspension),T7643
+GSM627825,TS,iPSC,T7643
+GSM627826,TS,neurons at rest (day 45 of differentiation),T7643
+GSM627827,TS,neurons kept in 67mM KCl for 9h,T7643
+GSM627828,TS,neurons at rest (day 45 of differentiation),T7643
+GSM627829,TS,neurons kept in 67mM KCl for 9h,T7643
+GSM627830,TS,neurospheres (at day 7 in suspension),T7643
+GSM627831,TS,iPSC,T7643
+GSM627832,TS,neurospheres (at day 7 in suspension),T7643
+GSM627834,TS,iPSC,T9886
+GSM627835,TS,iPSC,T9886
+GSM627836,TS,iPSC,T9886
+GSM627837,TS,neurons kept in 67mM KCl for 9h,T9886
+GSM627838,TS,iPSC,T9886
+GSM627839,TS,iPSC,T9886
+GSM627840,TS,iPSC,T9886
