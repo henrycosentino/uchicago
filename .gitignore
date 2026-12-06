@@ -6,6 +6,7 @@
 !models.py
 !train.py
 !plotting.py
+!2d.py
 !*.csv
 !*.pt
 !*.parquet
